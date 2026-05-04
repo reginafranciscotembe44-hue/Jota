@@ -1,0 +1,9 @@
+
+# Forge APK - Projeto: N° 8 J
+Identificador: Jota Tembe.com
+Versão: 1.0.0
+URL Base: https://starlit-mooncake-daccc2.netlify.app/
+
+Este pacote contém as configurações necessárias para compilar seu APK real usando Capacitor ou Cordova.
+O arquivo baixado é um Bundle de Configuração.
+    
